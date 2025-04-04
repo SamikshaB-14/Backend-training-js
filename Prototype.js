@@ -1,4 +1,4 @@
-// Prototype 
+// Prototype - Prototypes are the mechanism by which JavaScript objects inherit features from one another.
 const p1 = {
     xp1 : "I am inside P1",
 };
