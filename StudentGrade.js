@@ -12,19 +12,25 @@ let totalMarks = studentName.reduce((sum, student) => sum + student.marks, 0); /
 
 let averageMarks = totalMarks/studentName.length; // finding average as total marks divided by total number of students
 
-let grade = ""; // empty string
-
-if(averageMarks >= 90) {
-    grade = "A";
-} else if (averageMarks >= 80) {
-    grade = "B";
-} else if (averageMarks >= 70) {
-    grade = "C";
-} else if (averageMarks >= 60) {
-    grade = "D";
-} else {
-    grade = "E";
+function gradeOfStudents(marks) {
+    if(marks >= 90) {
+        return "A";
+    } else if (marks >= 80) {
+        return "B";
+    } else if (marks >= 70) {
+        return "C";
+    } else if (marks >= 60) {
+        return "D";
+    } else {
+        return "E";
+    }
 }
 
+// Grade for each students.
+for(let i = 0; i < studentName.length; i++) {
+    let grade = gradeOfStudents(studentName[i].marks);
+    console.log(`Grade : ${grade}`); // Generated grade.
+}
+
+
 console.log(`Average Marks : ${averageMarks}`); // Average marks calculated
-console.log(`Grade : ${grade}`); // Generated grade.
