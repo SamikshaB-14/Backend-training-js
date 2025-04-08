@@ -47,4 +47,4 @@ for(let i = 0; i < studentName.length; i++) {
 
 let averageMarks = totalMarks/countOfStudent; // calculating average as total marks divided by total number of students
 
-console.log(`Average Marks : ${averageMarks}`); // Printing Average marks calculated
+console.log(`Average Marks : ${averageMarks.toFixed(2)}`); // Printing Average marks calculated, toFixed(n) is used to round off.
