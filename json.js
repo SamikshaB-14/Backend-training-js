@@ -51,7 +51,7 @@ data.company.employees[1].firstName = "Chirakshi Updated"; // Changing first nam
 // Adding a new employee to the array
 data.company.employees.push({ "firstName": "Tony", "lastName": "Stark" });
 
-// Logging updated employees lista
+// Logging updated employees list
 console.log("\nUpdated employee names:");
 data.company.employees.forEach(employee => {
     console.log(employee.firstName + " " + employee.lastName);
