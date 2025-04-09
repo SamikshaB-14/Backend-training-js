@@ -1,8 +1,37 @@
-// JQuery
 $(document).ready(function() {
-    var myElements = $("#id01");
-    $("#demo").text("The text from the id01 paragraph is: " + myElements[0].innerHTML + " by using JQuery");
-});
+    // jQuery: Get element by ID (id01) and update the #demo paragraph
+    var myElements = $("#id01"); // jQuery way to find element by ID
+    $("#demo").text("The text from the id01 paragraph is: " + myElements[0].innerHTML + " by using JQuery<br>");
 
-const myElement = document.getElementById("id02");
-document.getElementById("demo").innerHTML = "The text from the id02 paragraph is: " + myElement.innerHTML + "by using Js";
+    // Vanilla JavaScript: Get element by ID (id02) and update the #demo paragraph
+    const myElement = document.getElementById("id02"); // JavaScript way to find element by ID
+    document.getElementById("demo").innerHTML += "<br>The text from the id02 paragraph is: " + myElement.innerHTML + " by using JS<br>";
+
+    // jQuery: Get all <p> elements (by tag) and update the #demo paragraph
+    var allParagraphs = $("p"); // jQuery way to find elements by tag
+    $("#demo").append("<br>The text in the first paragraph is: " + allParagraphs[0].innerHTML + " (from jQuery)<br>");
+
+    // Vanilla JavaScript: Get all <p> elements (by tag) and update the #demo paragraph
+    const paragraphs = document.getElementsByTagName("p"); // JavaScript way to find elements by tag
+    document.getElementById("demo").innerHTML += "<br>The text in the first paragraph is: " + paragraphs[0].innerHTML + " (from JavaScript)<br>";
+
+    // jQuery: Get the text content of element with ID "id02" and update #demo
+    var myTextJQuery = $("#id02").text(); // jQuery way to get text
+    $("#demo").append("<br>The text from id02 using jQuery is: " + myTextJQuery + "<br>");
+
+    // Vanilla JavaScript: Get the text content of element with ID "id02" and update #demo
+    const myTextJS = document.getElementById("id02").textContent; // JavaScript way to get text
+    document.getElementById("demo").innerHTML += "<br>The text from id02 using JavaScript is: " + myTextJS + "<br>";
+
+    // jQuery: Change the inner HTML of element with ID "id02"
+    $("#id02").html("<p>Hello World! This is changed using jQuery.</p>");
+
+    // Vanilla JavaScript: Change the inner HTML of element with ID "id02"
+    document.getElementById("id02").innerHTML = "<p>Hello World! This is changed using JavaScript.</p>";
+
+    // jQuery: Change the font size of element with ID "css"
+    $("#css").css("font-size", "35px");
+
+    // Vanilla JavaScript: Change the font size of element with ID "css"
+    document.getElementById("css").style.fontSize = "35px";
+});
