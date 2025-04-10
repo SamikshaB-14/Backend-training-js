@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Search (AJAX)</title>
+  <style>
+    input {
+      padding: 10px;
+      font-size: 16px;
+      margin: 10px;
+      width: 300px;
+    }
+    table {
+      border-collapse: collapse;
+      width: 60%;
+      margin-top: 10px;
+    }
+    table, th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Search Users by Name or Email</h2>
+
+  <input type="text" id="searchName" placeholder="Search by Name">
+  <input type="text" id="searchEmail" placeholder="Search by Email">
+  
+  <div id="result"></div>
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <!-- JS -->
+  <script src="searchAjax.js"></script>
+
+</body>
+</html>
