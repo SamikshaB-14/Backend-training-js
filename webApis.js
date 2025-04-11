@@ -20,15 +20,17 @@ document.getElementById() - is part of the DOM API that allows JavaScript to get
 
 addEventListener() - listens for user actions (like clicks) and runs the specified function when the action occurs.
 */
-
+// DOM Api
 document.getElementById('btn').addEventListener('click', function() {
     document.getElementById('message').textContent = "You clicked the button!";
   });
 
+// web history api
 function goBackFunction() {
   window.history.back();
 }
 
+// web Geolocation api
 let origin = location.origin;
 document.getElementById("locationApi").innerHTML = "Window location object: "+origin;
 
