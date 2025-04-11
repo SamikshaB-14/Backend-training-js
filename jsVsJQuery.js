@@ -1,3 +1,29 @@
+/*
+1. DOM Selection
+JavaScript: Uses getElementById, querySelector, etc. It's native, fast, and modern.
+jQuery: Uses $() to easily select elements with clean syntax.
+
+2. Cross-Browser Support
+JavaScript: Modern JS works well in all major browsers.
+jQuery: Built to handle browser differences automatically.
+
+3. Event Handling
+JavaScript: Uses addEventListener, very flexible but longer syntax.
+jQuery: Methods like .click() or .on() are shorter and easier.
+
+4. Animations
+JavaScript: Requires CSS or requestAnimationFrame(); more efficient.
+jQuery: Built-in functions like .fadeIn() make it very easy.
+
+5. AJAX Requests
+JavaScript: Uses fetch(), modern and promise-based.
+jQuery: $.ajax() is simple and works across older browsers.
+
+6. Code Size & Performance
+JavaScript: No extra files; loads faster.
+jQuery: Adds extra weight (~90 KB).
+*/
+
 $(document).ready(function() {
     // jQuery: Get element by ID (id01) and update the #demo paragraph
     var myElements = $("#id01"); // jQuery way to find element by ID
