@@ -9,7 +9,22 @@
     <h1>Web API</h1>
     <h3>Application programming interface</h3>
     <div id="message"></div>
-    <button id="btn">Click Here!</button>
+    <button id="btn">Click Here!</button><br><br>
+    <a href="redirect.html">Link to redirect</a><br><br>
+    <button onclick="history.go(1)">Go button</button> <!--The history.go() method loads a URL (page) from the history list.-->
+    
+    <br><br>
+    <p>The history.forward() method loads the next URL (page) in the history list.</p>
+    <button onclick="history.forward()">Go Forward Button</button>
+    <p id="locationApi" color="Green"></p>
+    <p id="apiTesting"></p>
+    <p>This property is removed (deprecated) in the latest web standard. Most browsers (Chrome, Edge, Firefox, Safari) returns Mozilla as appCodeName.</p>
+    <p id="navigatorApi"></p>
+    <br>
+    <h2>JavaScript Geolocation API</h2>
+    <p>Click the button to get your coordinates.</p><br>
+    <button onclick="getLocation()">Get Location Api Button</button>
+    <p id="getLocationApi"></p>
     <script src="webApis.js"></script>
 </body>
 </html>
