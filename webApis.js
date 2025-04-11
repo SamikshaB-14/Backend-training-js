@@ -24,3 +24,31 @@ addEventListener() - listens for user actions (like clicks) and runs the specifi
 document.getElementById('btn').addEventListener('click', function() {
     document.getElementById('message').textContent = "You clicked the button!";
   });
+
+function goBackFunction() {
+  window.history.back();
+}
+
+let origin = location.origin;
+document.getElementById("locationApi").innerHTML = "Window location object: "+origin;
+
+let language = window.navigator.language;
+document.getElementById("apiTesting").innerHTML = "Browser language: " + language;
+
+let browser = navigator.appCodeName;
+document.getElementById("navigatorApi").innerHTML = "Browser code name is : " + browser;
+
+const x = document.getElementById("getLocationApi");
+function getLocation() {
+  if (navigator.geolocation) {
+    navigator.geolocation.getCurrentPosition(showPosition);
+  } else {
+    x.innerHTML = "Geolocation is not supported by this browser."
+  }
+}
+
+function showPosition(position) {
+  x.innerHTML = "Latitude : " + position.coords.latitude + 
+  "<br>Longitude : " + position.coords.longitude + 
+  "<br>Timestamp : " + position.timestamp;
+}
