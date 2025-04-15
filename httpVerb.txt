@@ -1,0 +1,49 @@
+HTTP verbs (also called methods) describe the action you want to perform on a resource 
+(like data on a server). Think of them like commands in a conversation between a client 
+(browser/app) and a server.
+
+1. GET – Retrieve Data
+Purpose: Request data from the server.
+Request Body: Not allowed.
+Effect: Does not change any data on the server.
+Idempotent: Yes (multiple requests will return the same result).
+Typical Use Case: Fetching a list of users, details of a specific product, etc.
+
+e.g - GET /api/products/101
+
+2. POST – Create a New Resource
+Purpose: Submit data to the server to create a new resource.
+Request Body: Required (usually JSON or form data).
+Effect: Creates a new resource on the server.
+Idempotent: No (multiple submissions may create duplicate resources).
+Typical Use Case: Creating a new user, posting a comment, submitting a form.
+
+e.g - POST /api/users
+Body:
+{
+  "name": "John Doe",
+  "email": "john@example.com"
+}
+
+3. PUT – Update or Replace an Existing Resource
+Purpose: Replace an existing resource with new data.
+Request Body: Required.
+Effect: Fully replaces the targeted resource.
+Idempotent: Yes (sending the same request multiple times results in the same outcome).
+Typical Use Case: Updating a user's profile information.
+
+e.g - PUT /api/users/123
+Body:
+{
+  "name": "John Doe",
+  "email": "john@newdomain.com"
+}
+
+4. DELETE – Remove a Resource
+Purpose: Delete an existing resource.
+Request Body: Usually not required.
+Effect: Removes the targeted resource from the server.
+Idempotent: Yes (deleting the same resource multiple times results in the same state).
+Typical Use Case: Deleting a product, removing a user, canceling an order.
+
+e.g - DELETE /api/users/123

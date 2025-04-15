@@ -1,0 +1,25 @@
+Node js helps us to run js code to run outside the browser.
+Each browser have there own js engine, for chrome it's v8, for firefox it's spider monkey and 
+for safari it's apple js engine.
+Most popular is V8.
+Ryan Dahl, embedded V8 and C++ code, resulting node js. 
+Node js is runtime environment for js.  
+
+Node.js is an open source, cross-platform js server runtime environment, and is free.
+It uses JavaScript on the server
+Node.js uses asynchronous programming
+
+Way Node.js handle a file request:
+1.Sends the task to the computer's file system.
+2.Ready to handle the next request.
+3.When the file system has opened and read the file, the server returns the content to the 
+client.
+
+Node.js eliminates the waiting, and simply continues with the next request.
+Node.js runs single-threaded, non-blocking, asynchronous programming, which is very memory
+efficient.
+
+Node.js can generate dynamic page content
+It can create, open, read, write, delete, and close files on the server
+It can also add, delete, modify data in your database.
+

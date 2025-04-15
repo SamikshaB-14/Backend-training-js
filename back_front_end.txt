@@ -1,0 +1,39 @@
+1. Frontend (Client-side)
+The frontend is everything that users interact with directly on a website or web 
+application. It's the part that you see and experience on your screen. 
+
+Key components of the frontend:
+- HTML (HyperText Markup Language): Structures the content of web pages.
+- CSS (Cascading Style Sheets): Defines the layout, colors, fonts, and overall design
+  of a webpage.
+- JavaScript: Adds interactivity to a webpage (e.g., dropdowns, buttons, animations).
+
+In essence, frontend is all about design, layout, and interaction. It ensures the 
+website looks good and works well for users.
+Basically what you see and interact with.
+
+2. Backend (Server-side)
+The backend refers to everything that happens on the server, behind the scenes. It’s 
+responsible for managing and processing data, handling business logic, and ensuring the 
+functionality of the website or application. It's all business logic.
+
+Key components of the backend:
+- Server: The computer that hosts the website or application and delivers content to the
+  frontend.
+- Database: Stores data (e.g., user accounts, product information) that the application 
+  uses.
+- Programming Languages: Backend developers often use languages like Python, Java, Ruby,
+  PHP, or Node.js to create the logic that powers the application.
+- APIs (Application Programming Interfaces): Enable communication between the frontend 
+  and backend (for example, sending data from a form on the frontend to the backend for 
+  processing).
+
+In essence, the backend is about data processing, storage, and application logic. It 
+makes sure everything works smoothly and communicates with the frontend.
+Basically what makes everything run behind the scenes.
+
+Example:
+- Frontend: The webpage where you enter your username and password to log in, Google form.
+- Backend: The server that checks your credentials in the database and lets you log in if 
+  they match.
+ 

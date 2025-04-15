@@ -1,0 +1,34 @@
+A REST API - Representational State Transfer API, is a type of web API that follows a set of 
+architectural principles for building and interacting with web services over HTTP. It’s one
+of the most common ways that applications communicate over the internet.
+
+What Does REST Mean?
+REST is a design style, not a protocol. It defines how systems should interact with each 
+other.
+
+A RESTful API uses standard HTTP methods and has a few key characteristics:
+
+Stateless: Each API call is independent and contains all the information needed to complete the request. The server doesn’t store any information about the client’s previous requests.
+
+Client-Server: The client (frontend) and server (backend) are separated. The API acts as a bridge between them.
+
+Cacheable: Responses can be cached to improve performance.
+
+Uniform Interface: REST APIs use standard URLs and HTTP methods to perform operations.
+
+Layered System: The system can be composed of multiple layers (e.g., load balancers, security, etc.) without the client needing to know.
+
+HTTP Methods in REST API
+REST APIs rely heavily on the following HTTP methods:
+
+Method	
+GET - Retrieve data
+      GET /users → Get a list of users
+POST - Create new data
+       POST /users → Create a new user
+PUT - Update existing data (full replace)
+      PUT /users/1 → Replace user #1
+PATCH - Update part of existing data
+        PATCH /users/1 → Update user #1
+DELETE - Delete data
+         DELETE /users/1 → Delete user #1
