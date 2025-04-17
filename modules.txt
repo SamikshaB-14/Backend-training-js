@@ -1,0 +1,28 @@
+One of the key features of Node.js is its modular architecture, which allows developers to organize their code 
+into manageable, reusable pieces called modules.
+
+Types of Modules in Node JS is a set of functions that can be included in your program. Node JS has its own set
+of modules that can be included without installation. Every module has its own context so it cannot be mixed 
+with another module. Each module can be placed in a separate js file. Consider modules to be the same as JavaScript 
+libraries, a set of functions you want to include in your application.
+
+Node js has the following 3 types of modules:
+
+1. Core modules :
+These are modules that come with Node.js and can be used without any additional installation. 
+Examples -
+fs: File system operations
+http: HTTP server and client
+path: File and directory path utilities
+os: Operating system-related utility methods.
+
+2. Third-Party Modules:
+These modules are created by the community and can be installed using npm (Node Package Manager). Examples include:
+
+express: Web application framework
+mongoose: MongoDB object modeling tool
+lodash: Utility library for working with arrays, numbers, objects, etc.
+
+3. Custom Modules:
+These are modules you create yourself to encapsulate specific functionality. You can export functions, objects, or variables from these modules and import them into other files.
+
