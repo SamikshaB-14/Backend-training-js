@@ -1,0 +1,76 @@
+Http - is the standard protocol used for transmitting data over the web.
+It operates over port 80.
+Data transmitted over http is not encrypted.
+It uses tcp to achieve reliability.
+inband protocol
+stateless
+The Hypertext Transfer Protocol (HTTP) is the foundation of the World Wide Web, and is used to load webpages 
+using hypertext links. HTTP is an application layer protocol designed to transfer information between networked 
+devices and runs on top of other layers of the network protocol stack. A typical flow over HTTP involves a client
+machine making a request to a server, which then sends a response message.
+
+Each HTTP request made across the Internet carries with it a series of encoded data that carries different 
+types of information. A typical HTTP request contains:
+
+1. HTTP version type
+2. a URL
+3. an HTTP method - An HTTP method, sometimes referred to as an HTTP verb, indicates the action that the HTTP 
+   request expects from the queried server. (GET, POST,..)
+4. HTTP request headers - HTTP headers contain text information stored in key-value pairs, and they are included
+   in every HTTP request (and response). These headers communicate core information, such as what browser the 
+   client is using and what data is being requested.The use of this Request Header is to provide core information 
+   about the client’s information, etc.
+5. Optional HTTP body.
+
+HTTP request body - The body of a request is the part that contains the ‘body’ of information the request is 
+transferring. The body of an HTTP request contains any information being submitted to the web server, such as a
+username and password, or any other data entered into a form.   
+
+http response - An HTTP response is what web clients (often browsers) receive from an Internet server in answer
+to an HTTP request. These responses communicate valuable information based on what was asked for in the HTTP 
+request.
+
+A typical HTTP response contains:
+
+1.HTTP status code
+2. HTTP response headers - HTTP Response headers are simply like an HTTP Request where it has that work to send
+   some important files and data to the HTTP Response Body.
+3. optional HTTP response body - HTTP Responses are the responses that are received successfully upon the request.
+
+1xx Informational
+2xx Success
+3xx Redirection
+4xx Client Error
+5xx Server Error
+
+Http response headers - Much like an HTTP request, an HTTP response comes with headers that convey important 
+information such as the language and format of the data being sent in the response body.
+
+What is HyperText?
+The protocol used to transfer hypertext between two computers is known as HyperText Transfer Protocol. 
+HTTP provides a standard between a web browser and a web server to establish communication. It is a set of rules
+for transferring data from one computer to another. Data such as text, images, and other multimedia files are 
+shared on the World Wide Web. 
+
+Working of HTTP [HyperText Transfer Protocol]
+First of all, whenever we want to open any website, we first open a web browser. after that we will type the URL 
+of that website (e.g., www.facebook.com ). This URL is now sent to the Domain Name Server (DNS). Then DNS first 
+checks records for this URL in their database, and then DNS will return the IP address to the web browser 
+corresponding to this URL. Now, the browser can send requests to the actual server. 
+
+After the server sends data to the client, the connection will be closed. If we want something else from the 
+server, we should have to re-establish the connection between the client and the server. 
+
+
+
+
+
+
+
+
+https - http secure
+is a secure version of http that uses encryption to protect data during transmittion.
+It operates over port 443.
+Http encrypts data using ssl(secure sockets layer) or tls(transport layer security) protocol.
+
+

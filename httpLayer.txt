@@ -1,0 +1,73 @@
+Which layer protocol is HTTP?
+
+HTTP is an Application Layer protocol in both the OSI and TCP/IP models. It handles communication between web 
+clients and servers.
+ 
+What are OSI and TCP/IP Models?
+
+Both are network reference models that explain how data moves across networks — from one device to another. Think of them as blueprints for how communication happens between computers.
+
+OSI Model - Open systems Interconnection
+The OSI (Open Systems Interconnection) Model is a set of rules that explains how different computer systems communicate over a network.
+ This layered approach makes it easier for different devices and technologies to work together. OSI Model provides a clear structure for data transmission and managing network issues. The OSI Model is widely used as a reference to understand how network systems function.
+Layer -  Function
+7. Application - Interface for end-user apps (e.g., HTTP, FTP, SMTP) - serves as a window
+These applications produce the data to be transferred over the network. 
+
+6. Presentation(Translation layer) - Data translation, encryption, compression
+The data from the application layer is extracted here and manipulated as per the required format to transmit over the network. 
+
+5. Session - Manages sessions/connections between devices, authentication and security
+Session Layer in the OSI Model is responsible for the establishment of connections, management of connections, and terminations of sessions between two devices. 
+
+4. Transport - Reliable data transfer (TCP), error handling
+It provides services to the application layer and takes services from the network layer. The data in the transport layer is referred to as Segments. It is responsible for the end-to-end delivery of the complete message. The transport layer also provides the acknowledgment of the successful data transmission and re-transmits the data if an error is found. 
+
+3. Network - Routing and addressing (IP)
+The sender and receiver’s IP address are placed in the header by the network layer. Segment in the Network layer is referred to as Packet. Network layer is implemented by networking devices such as routers and switches.
+
+2. Data Link - MAC addresses, error detection (Ethernet, switches), node-to-node delivery of the message
+The main function of this layer is to make sure data transfer is error-free from one node to another, over the physical layer. When a packet arrives in a network, it should transmit it to the Host using its MAC address.
+
+1. Physical - Hardware transmission (cables, signals, radio)
+It is responsible for the actual physical connection between the devices. Physical Layer is responsible for transmitting individual bits from one node to the next. When receiving data, this layer will get the signal received and convert it into 0s and 1s and send them to the Data Link layer, which will put the frame back together. Common physical layer devices are Hub, Repeater, Modem, and Cables.
+
+TCP/IP Model
+Layer - Function 
+4. Application - Combines OSI’s top 3 layers,
+It supports protocols like HTTP, HTTPS, FTP, SSH, and DNS for specific tasks.
+This layer handles data formatting, encryption, and session control.
+It provides network services directly to end-user applications.
+
+3. Transport - Ensures data delivery (TCP, UDP)
+This layer ensures reliable or fast delivery of data between two devices.
+TCP offers reliable, ordered, and error-checked delivery.
+It manages retransmissions, flow control, and communication ports.
+Basically, it builds a bridge between applications on both ends.
+
+2. Internet - Routing and IP addressing (IP)
+The Internet Layer routes data from the source device to the destination using IP addresses.
+It breaks data into packets and assigns source and destination IPs to each one.
+Routers use this information to move packets across networks.
+
+1. Network Access - Physical data transmission (Ethernet, Wi-Fi)
+This layer handles how data is physically transmitted over the network using cables, Wi-Fi, etc.
+It includes both hardware (like NICs and routers) and protocols (like Ethernet and PPP).
+It deals with framing, MAC addresses, and basic error detection.
+On the receiving side, it extracts and forwards data up the stack.
+
+What lower level protocol it uses?
+Lower-Level Protocols HTTP Uses:
+	Transport Layer: TCP (Transmission Control Protocol)
+    	HTTP uses TCP for reliable data transmission. TCP ensures that data packets arrive in the correct order,
+        without loss or duplication. HTTP sends its requests and responses over TCP, which is why it operates 
+        reliably (using port 80 by default for HTTP and port 443 for HTTPS).
+
+	Internet Layer: IP (Internet Protocol)
+    	The IP protocol is used by HTTP for addressing and routing packets across networks. It ensures that the 
+        data (HTTP requests or responses) gets from the source to the destination, using IP addresses.
+
+	Network Access Layer
+    	At this layer, protocols like Ethernet or Wi-Fi are used to physically send the data over the network 
+        (whether it’s through cables or wireless communication).
+

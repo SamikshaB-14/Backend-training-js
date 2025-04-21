@@ -1,0 +1,53 @@
+Transport Layer Securities (TLS) are designed to provide security at the transport layer. TLS was derived from 
+a security protocol called Secure Socket Layer (SSL). TLS ensures that no third party may eavesdrop or tampers 
+with any message.
+
+There are several benefits of TLS:
+Encryption - TLS/SSL can help to secure transmitted data using encryption.
+Interoperability -  TLS/SSL works with most web browsers, including Microsoft Internet Explorer and on most
+                    operating systems and web servers.
+Algorithm flexibility - TLS/SSL provides operations for authentication mechanism, encryption algorithms and
+                        hashing algorithm that are used during the secure session.
+Ease of Deployment - Many applications TLS/SSL temporarily on a windows server 2003 operating systems.
+Ease of Use - Because we implement TLS/SSL beneath the application layer, most of its operations are completely invisible to client.
+	 
+Transport Layer Security (TLS) continues to play a critical role in securing data transmission over networks, 
+especially on the internet.
+
+Enhanced Security Features:
+TLS employs a variety of cryptographic algorithms to provide a secure communication channel. This includes 
+symmetric encryption algorithms like AES (Advanced Encryption Standard) and asymmetric algorithms like RSA and 
+Diffie-Hellman key exchange. Additionally, TLS supports various hash functions for message integrity, such as 
+SHA-256, ensuring that data remains confidential and unaltered during transit.
+
+Certificate-Based Authentication:
+One of the key components of TLS is its certificate-based authentication mechanism. When a client connects to a
+server, the server presents its digital certificate, which includes its public key and other identifying 
+information. The client verifies the authenticity of the certificate using trusted root certificates stored 
+locally or provided by a trusted authority, thereby establishing the server’s identity.
+
+Forward Secrecy:
+TLS supports forward secrecy, a crucial security feature that ensures that even if an attacker compromises the 
+server’s private key in the future, they cannot decrypt past communications. This is achieved by generating 
+ephemeral session keys for each session, which are not stored and thus cannot be compromised retroactively.
+
+TLS Handshake Protocol:
+The TLS handshake protocol is a crucial phase in establishing a secure connection between the client and the 
+server. It involves multiple steps, including negotiating the TLS version, cipher suite, and exchanging 
+cryptographic parameters. The handshake concludes with the exchange of key material used to derive session 
+keys for encrypting and decrypting data.
+
+Perfect Forward Secrecy (PFS):
+Perfect Forward Secrecy is an advanced feature supported by TLS that ensures the confidentiality of past sessions
+even if the long-term secret keys are compromised. With PFS, each session key is derived independently, 
+providing an additional layer of security against potential key compromise.
+
+TLS Deployment Best Practices:
+To ensure the effectiveness of TLS, it’s essential to follow best practices in its deployment. This includes 
+regularly updating TLS configurations to support the latest cryptographic standards and protocols, disabling 
+deprecated algorithms and cipher suites, and keeping certificates up-to-date with strong key lengths.
+
+Continual Evolution:
+TLS standards continue to evolve to address emerging security threats and vulnerabilities. Ongoing efforts by 
+standards bodies, such as the Internet Engineering Task Force (IETF), ensure that TLS remains robust and 
+resilient against evolving attack vectors.
