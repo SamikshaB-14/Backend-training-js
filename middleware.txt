@@ -1,0 +1,12 @@
+In Node.js, middleware is a function that has access to the request, response, and the next middleware function 
+in the application’s request-response cycle. Middleware functions are executed in sequence, and they can perform
+a wide variety of tasks, such as logging, authentication, validation, or error handling.
+
+Normal Middleware
+A normal middleware function performs specific tasks and can either terminate the request-response cycle or pass
+control to the next middleware.
+
+Error Handling Middleware
+Error handling middleware is a special kind of middleware function that is defined last in the middleware stack.
+It has four parameters (err, req, res, next) rather than three like other middleware functions. The err 
+parameter is used to pass the error object from earlier middleware or route handlers.
