@@ -1,0 +1,40 @@
+What is ORM?
+Object-Relational Mapping (ORM) is a technique that allows you to interact with a relational database using 
+object-oriented programming languages. Instead of manually writing SQL queries, ORM tools automatically handle 
+the conversion between your objects in code and the tables/rows in your database.
+
+In relational databases, data is stored in tables with rows and columns, but in object-oriented programming 
+(OOP), data is represented as objects. ORM bridges this gap by mapping your objects to the corresponding database 
+tables, letting you interact with the database using code, rather than SQL.
+
+How ORM Works:
+In ORM, you define classes that represent entities in your database. These classes are called models, and the 
+attributes of these models correspond to the columns in the database table. ORM tools then handle the creation,
+retrieval, updating, and deletion (CRUD operations) of database records based on your object methods.
+
+When Should You Use ORM?
+
+1. When working with relational databases (e.g., MySQL, PostgreSQL, Oracle) and you want to avoid writing SQL 
+queries manually.
+2. When you prefer to work in an object-oriented programming environment and want to map objects to database 
+tables automatically.
+3. For rapid application development where you need to focus on building business logic rather than dealing 
+with complex SQL.
+4. When your database interactions are standard CRUD operations, and you don't need to optimize queries heavily.
+
+Object-Document Mapping (ODM) - is a technique used to map objects in your code to documents in NoSQL databases, 
+like MongoDB. In traditional databases, you have rows and columns, but in document-based databases, you work 
+with documents (often in JSON or BSON format).
+
+How ODM Works:
+When you work with a document database, your code has objects (such as a Student object), and you want to 
+store these objects as documents in the database. ODM tools automatically map your object structure to a 
+document format and store it in the database.
+
+When Should You Use ODM?
+
+1. When you're working with document databases like MongoDB and prefer a high-level abstraction over manual 
+query writing.
+2. When you need the flexibility of a schema-less database and want to store data in a more flexible format.
+3. For applications that require rapid development and do not need to manage complex or fine-tuned database 
+queries.
