@@ -1,0 +1,18 @@
+PostgreSQL is an object-relational database management system (ORDBMS), that uses and extends the SQL language,
+combining traditional relational database features with advanced data types and performance optimizations.
+
+Key features of PostgreSQL include:
+Writing complex queries
+Implementing foreign keys for referential integrity
+Applying triggers
+Having updatable views
+Transactional integrity
+Multiversion concurrency control
+
+PostgreSQL can be extended by users in many ways. For example, users can add:
+New data types
+Functions
+Operators
+Aggregate functions
+Index methods
+Procedural languages

@@ -1,0 +1,41 @@
+What is the use of sync true and sync false option in sequelize?
+
+In Sequelize, sync() is a method used to synchronize your models with the database. When you call sync(), it 
+ensures that the tables in the database are created according to the model definitions you have provided in 
+your code.
+There are two main options you can pass to sync():
+
+force: true
+alter: true
+
+1. sync({ force: true })
+Purpose: When you use { force: true }, Sequelize will drop the existing tables and recreate them every time 
+you call sync(). This is destructive, as it removes all the data in the table and re-creates the schema 
+according to your model definitions.
+
+Use Case: This option is useful in development environments, where you frequently change your models and want 
+to reset the database schema to match the latest version of your models. Do not use it in production, as it 
+will delete all data in the table.
+
+e.g
+sequelize.sync({ force: true })
+  .then(() => {
+    console.log("Database synchronized with force: true");
+  });
+
+
+2. sync({ alter: true })
+Purpose: The alter: true option tells Sequelize to check if the database schema is up to date with the model 
+definitions. If there are any differences (e.g., new fields, missing fields), Sequelize will try to alter the 
+existing table to match the model definitions without deleting any data. This option modifies the table schema
+while preserving existing data.
+
+Use Case: alter: true is a good option for development or staging environments when you want to keep the data 
+and update the schema automatically without dropping the entire table. However, this option might not handle 
+very complex schema changes or data migrations, so it's not always safe for production.
+
+e.g
+sequelize.sync({ alter: true })
+  .then(() => {
+    console.log("Database synchronized with alter: true");
+});
