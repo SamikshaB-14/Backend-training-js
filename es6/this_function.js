@@ -1,13 +1,13 @@
-// if we call function as a method in an object this will always return a reference to that object
-// if wer call function as a standalone object or outside of an object this will return the global object 
-// which the window object in browsers
+// if we call the function as a method in an object this will always return a reference to that object
+// if we call the function as a standalone object or outside of an object this will return the global object 
+// which is the window object in browsers
 
-// es6 object with a method using shorthand syntax
+// es6 object with a method 
 const person = {
     name: 'Sam',
-    // Method: called with object, `this` refers to the object
+    // Method: called with object, "this" refers to the object
     walk() {
-        console.log("this inside walk(): " , this); // entire object 
+        console.log("this inside walk(): " , this); // here "this" will refer to entire object 
         console.log(this.name); // name variable inside object
     }
 };
