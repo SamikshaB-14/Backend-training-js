@@ -1,4 +1,3 @@
-// postgres.js
 import { Sequelize } from "sequelize";
 import { createUserModel } from "../model/userSchema.js";
 
@@ -14,11 +13,15 @@ const connection = async () => {
     await sequelize.authenticate();
     console.log("Connection established");
     userModel = await createUserModel(sequelize);
-    await sequelize.sync();
     console.log("Database synced");
   } catch (err) {
     console.error("DB connection failed:", err);
   }
 };
 
-export { connection, userModel };
+const getUserModel = () => {
+  if (!userModel) throw new Error("Model not initialized");
+  return userModel;
+};
+
+export { connection, getUserModel };
