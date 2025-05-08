@@ -1,32 +1,17 @@
-import { getUserModel } from "../postgres/postgres.js";
+// Central controller that delegates to service functions for user operations
 
-export const getallUser = async (req, res) => {
-  console.log("GET method in controller");
-  try {
-    const userModel = getUserModel();
-    const users = await userModel.findAll();
-    if (users.length === 0) {
-      return res.status(200).json("There's nothing in table");
-    }
-    return res.status(200).json(users);
-  } catch (error) {
-    console.log(error);
-    return res.status(500).json("Some error occurred!");
-  }
-};
+// Importing service functions
+import { getallUser } from "./service/getUser.js";
+import { postData } from "./service/postUser.js";
+import { updateUser } from "./service/putUser.js";
+import { deleteUser } from "./service/deleteUser.js"; 
+import { getUser } from "./service/findAndCount.js"
 
-export const postData = async (req, res) => {
-  const { name, city, education } = req.body;
-  try {
-    const userModel = getUserModel();
-    const user = await userModel.findOne({ where: { name } });
-    if (!user) {
-      await userModel.create(req.body);
-      return res.status(201).json({ message: "User added successfully!" });
-    }
-    return res.status(200).json({ message: "User with the given name already exists!" });
-  } catch (error) {
-    console.log(error);
-    return res.status(500).json("Error occurred!");
-  }
+// Re-export them for use in routes
+export {
+  getallUser,
+  postData,
+  updateUser,
+  deleteUser,
+  getUser
 };
