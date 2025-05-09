@@ -1,0 +1,33 @@
+Sequelize ORM (Object-Relational Mapping) is like a helper tool for programmers creating applications that need
+databases. It’s like a friendly bridge connecting our code in Node.js with the database where we can store all 
+the essential information.
+
+‘Sequelization’ means linking a Node.js application to a special tool that helps databases and the app work 
+better together. This tool is called an object-relational mapper, and it’s used to make sure the database and 
+the app, are in sync.
+
+Benefits of Sequelize ORM - 
+1. Easier Data Handling - perform CRUD operation in js.
+2. Database Agnostic - Sequelize can work with different DBs like MySql, PostgreSQL, SQLite, we can switch DB 
+easily without any need to rewrite the code.
+3. Object Oriented Approach - It lets we define our own data model using js object.
+4. Data Validation - Ensures the DB follow certrain rules.
+5. Migration - When our app evolves and our database structure changes, Sequelize helps manage these changes 
+smoothly without causing data loss.
+6. Security - Guards agains SQL injections.
+
+In Sequelize ORM for Node.js, a “model” is like a blueprint for our data.
+
+It defines how our data should look and how it should behave when we interact with it. 
+
+Migration - is use to keep track of changes to the database. With migrations we can transfer our existing database 
+into another state and vice versa: Those state transitions are saved in migration files, which describe how to 
+get to the new state and how to revert the changes in order to get back to the old state.
+For migration we use Sequelize Command line interface (CLI), it also supports project bootstrapping.
+
+A Migration in Sequelize is a javascript file which exports two functions, up and down, that dictates how to 
+perform the migration and undo it. You define those functions manually, but you don't call them manually; they will 
+be called automatically by the CLI. In these functions, you should simply perform whatever queries you need, with the 
+help of sequelize.query and whichever other methods Sequelize provides to you. There is no extra magic beyond that.
+
+
