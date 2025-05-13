@@ -1,5 +1,3 @@
-// Fixed app.js with full comments and working routes
-
 const express = require('express');
 const app = express();
 const jwt = require("jsonwebtoken");
