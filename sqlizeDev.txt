@@ -1,0 +1,93 @@
+Sequelize CLI (Command Line Interface) is a user-friendly ORM (Object Relational Mapping) tool for Node.js, 
+compatible with SQL databases. It offers numerous features such as support for multiple dialects, transaction 
+management, data validation, and model associations.
+
+Using Sequelize allows you to work more effectively on your Node.js projects while harnessing the capabilities 
+of SQL databases. 
+
+sequelize-cli is not strictly a dev-only dependency, but it is typically installed as a dev dependency.
+
+Sequelize-cli is used during development to - initialize Sequelize projects (sequelize init), generate models,
+migrations, and seeders and run migrations and seed data
+
+To install the Sequelize CLI:
+
+# using npm
+npm install --save-dev sequelize-cli
+
+To create an empty project you will need to execute init command
+
+# using npm
+npx sequelize-cli init
+
+This will create the following folders - 
+    config, contains the config file, which tells CLI how to connect with the database
+    models, contains all models for your project
+    migrations, contains all migration files
+    seeders, contains all seed files
+
+config/config.json - 
+{
+  "development": {
+    "username": "postgres",
+    "password": "postgres",
+    "database": "database_development",
+    "host": "127.0.0.1",
+    "dialect": "postgres"
+  },
+  "test": {
+    "username": "postgres",
+    "password": "postgres",
+    "database": "database_development",
+    "host": "127.0.0.1",
+    "dialect": "postgres"
+  },
+  "production": {
+    "username": "postgres",
+    "password": "postgres",
+    "database": "database_development",
+    "host": "127.0.0.1",
+    "dialect": "postgres"
+  },
+}
+
+We will use model:generate command. This command requires two options:
+
+name: the name of the model;
+attributes: the list of model attributes.
+
+# using npm
+npx sequelize-cli model:generate --name User --attributes firstName:string,lastName:string,email:string 
+
+Sequelize will only use Model files, it's the table representation. On the other hand, the migration file is a 
+change in that model or more specifically that table, used by CLI. Treat migrations like a commit or a log for 
+some change in the database.
+
+migration file.
+
+module.exports = {
+  up: (queryInterface, Sequelize) => {
+    // logic for transforming into the new state
+  },
+  down: (queryInterface, Sequelize) => {
+    // logic for reverting the changes
+  },
+};
+
+# using npm
+npx sequelize-cli migration:generate --name migration-example
+
+Now to actually create that table in the database you need to run db:migrate command.
+
+# using npm
+npx sequelize-cli db:migrate
+
+You can use db:migrate:undo, this command will revert the most recent migration.
+
+# using npm
+npx sequelize-cli db:migrate:undo
+
+reate a seed file that will add a demo user to our User table.
+
+# using npm
+npx sequelize-cli seed:generate --name demo-user
