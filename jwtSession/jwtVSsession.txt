@@ -1,0 +1,19 @@
+JSON Web Token (JWT) serves as a compact and self-contained mechanism for securely transmitting information 
+between parties as a JSON object.
+JWT Structure:
+Header: Specifies the token type (JWT) and the signing algorithm (e.g., HMAC SHA256).
+Payload: Contains the claims, which are statements about an entity (user) and additional metadata.
+Signature: Created by encoding the header and payload with a secret, ensuring the token’s integrity.
+
+JWT Authentication: Here, the server generates a token that the client stores and presents with each request. 
+It's a stateless method, meaning the server doesn't need to keep a record of the token.
+
+Session-based authentication, often referred to as cookie-based authentication, is a method where the server
+plays a pivotal role in maintaining user authentication records.
+Working : 1. User Authentication
+2. Session Creation
+3. Cookie Storage
+4. Session Validation
+
+Session-Based Authentication: Contrarily, it's stateful. The server creates a session for the user and stores 
+session data on the server-side. The client holds only a session identifier, typically in a cookie.
