@@ -1,6 +1,5 @@
 // importing v4 function from the uuid package
 const { v4: uuidv4 } = require('uuid');
-const user = require('../../DAY_15/Cascade/models/user');
 
 // simulating a simple in memory database as a js object
 const usersDB = {};

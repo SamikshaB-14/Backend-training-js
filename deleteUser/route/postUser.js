@@ -15,3 +15,9 @@ router.post('/', async (req, res) => {
 });
 
 module.exports = router;
+
+
+// POST http://localhost:3000/users
+// {
+//   "name": "Ram Chandra"
+// }
