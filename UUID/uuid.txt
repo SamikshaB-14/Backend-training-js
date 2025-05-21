@@ -1,0 +1,44 @@
+A Universally Unique Identifier (UUID) is a 128-bit value used to uniquely identify information in computer 
+systems. It's essentially a unique label, often represented as a 36-character alphanumeric string, used to 
+identify resources or entities within a system. UUIDs are standardized by RFC 4122. 
+Standard format:
+UUIDs are typically represented as a string of 32 hexadecimal digits, grouped by hyphens 
+(e.g., a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11). 
+
+npm i uuid
+
+Version 1: UUIDs using a timestamp and monotonic counter.
+Version 3: UUIDs based on the MD5 hash of some data.
+Version 4: UUIDs with random data.
+Version 5: UUIDs based on the SHA1 hash of some data.
+Version 6: UUIDs using a timestamp and monotonic counter (sortable).
+Version 7: UUIDs using a Unix timestamp (sortable).
+Version 8: UUIDs using user-defined data.
+
+A UUID is made up of 32 hexadecimal characters (0-9, a-f), displayed in this format
+8-4-4-4-12   (total: 36 characters including 4 dashes)
+8 hex digits → 32 bits
+4 hex digits → 16 bits
+4 hex digits → 16 bits (first character is version)
+4 hex digits → 16 bits (first two bits are variant)
+12 hex digits → 48 bits
+
+Version-2 is called "DCE security" UUIDs in RFC 4122. Version-2 specifications are published by DCE. Generate
+Version-2 UUIDs.
+
+Version-2 UUIDs are not used very widely because of several problems with the format. These UUIDs can be useful
+because they contain data about when, where, and by whom the UUIDs were generated. This use a useful attribute 
+in some systems. However, it doesn't make sense form an online generation tool like uuidtools.com.
+
+V2 UUIDs include the MAC address of the generator, lossy timestamp, and an account ID such as user ID or
+group ID on the local computer. Because of the information included in the UUID, there is limited space for 
+randomness. The clock section of the UUID only advances every 429.47 seconds (~7 minutes). During any 7 minute 
+period, there are only 64 available different UUIDs!
+
+Version-4 UUIDs are randomly generated. There are over 5.3 x 1036 unique v4 UUIDs. This is the most common UUID version.
+
+Version-4, variant-1 UUIDs are used in the game Minecraft. You can use our tool to generate Minecraft UUIDs than can be
+used in-game.
+
+Version-4, variant-2 is called a "GUID" on Microsoft systems. GUIDs are a Microsoft implementation of DCE UUIDs. GUIDs 
+mostly conform to RFC4122. The only difference is in the byte order.
