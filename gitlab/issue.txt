@@ -1,0 +1,7 @@
+Issues help you collaborate with your team to plan, track, and deliver work in GitLab. Issues:
+
+Track feature proposals, tasks, support requests, and bug reports.
+Organize and prioritize work with assignees, due dates, and health status.
+Facilitate team discussion and decision-making through comments and threaded discussions.
+Support custom workflows through templates, labels, epics, and boards.
+Integrate with external tools like Zoom, Jira, and email services.

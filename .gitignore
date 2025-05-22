@@ -1,0 +1,5 @@
+axios/node_modules
+bcrypt/node_modules
+gitlab/jwtGitlab/node_modules
+gitlab/usingJWT/node_modules
+gitlab/usingPAT/node_modules

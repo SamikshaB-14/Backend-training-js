@@ -1,0 +1,16 @@
+GitLab provides a REST API and a GraphQL API for programmatic access to its resources. The REST API allows you 
+to automate tasks, integrate with other systems, and manage GitLab resources. The GraphQL API offers a more 
+targeted and flexible way to access data, with the ability to request only what's needed and versioning by 
+default.
+
+to get gitlab all pipelines api 
+https://gitlab.com/api/v4/projects/<project_id>/pipelines
+
+to get individual pipeline api
+https://gitlab.com/api/v4/projects/<project_id>/pipelines/<pipeline_id>
+
+to get gitlab job api
+https://gitlab.com/api/v4/projects/<project_id>/pipelines/<pipeline_id>/jobs
+
+to get individual pipeline api
+https://gitlab.com/api/v4/projects/<project_id>/jobs/<job_id>
