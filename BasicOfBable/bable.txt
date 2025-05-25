@@ -1,0 +1,36 @@
+Babel is a toolchain that is mainly used to convert ECMAscript 2015+ code into a backwards compatible version of js in current and older browsers or environments.
+
+babel can - 
+1. Transform syntax
+2. Polyfill features that are missing in your target environments
+3. Source code transformations
+
+@babel/core - This is the main package to run any babel setup or configuration
+@babel/cli - Babel comes with a built-in CLI which can be used to compile files from the command line.
+@babel/preset-env - This enables us to use new and upcomoing features which node js is yet to understand. New features are always new and will probably take time to implement in Nodejs by default.
+
+Compile Files : 
+npx babel index.js - It compiles index.js file.
+npx babel index.js --out-file index-compiled.js - It compiles index.js file and output to a file index-compiled.js. We can usse --out-file or -o.
+npx babel index.js --watch --out-file index-compiled.js - It comples index.js every time we make changes and output to a file index-compiled.js. We can use --watch or -watch
+
+Compile Directory :
+npx babel src --out-dir prd - It compiles the entire src directory and output it to the prd directory by using either --out-dir or -d. This doesn't overwrite any other files or directories in lib.
+
+Setup Babel 
+Install all required babel packages
+Create a file called .bablre at the root directory of project 
+{ "presets":["@babel/preset-env]} // "@babel/env"
+
+Open package.json file - for production
+"scripts": {
+    "build": "babel index.js --out-dir prd",
+    "start": "npm run build && nodemon prd/index.js:",
+    "serve": "node prd/index.js"
+}
+
+Open package.json file - for development
+"scripts": {
+    "build": "babel index.js -w --out-dir prd",
+    "dev": "nodemon prd/index.js:"
+}
