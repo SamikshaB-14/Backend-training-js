@@ -1,7 +1,7 @@
 'use strict';
 module.exports = {
   up: async (queryInterface, Sequelize) => {
-    await queryInterface.createTable('Tickets', {
+    await queryInterface.createTable('tickets', { 
       id: {
         allowNull: false,
         autoIncrement: true,
@@ -11,26 +11,27 @@ module.exports = {
       title: {
         type: Sequelize.STRING
       },
-      userId: {
+      user_id: { 
         type: Sequelize.INTEGER,
         allowNull: false,
         references: {
-          model: 'Users',
+          model: 'users', 
           key: 'id'
         },
         onDelete: 'CASCADE'
       },
-      createdAt: {
+      created_at: { 
         allowNull: false,
         type: Sequelize.DATE
       },
-      updatedAt: {
+      updated_at: {
         allowNull: false,
         type: Sequelize.DATE
       }
     });
   },
+
   down: async (queryInterface, Sequelize) => {
-    await queryInterface.dropTable('Tickets');
+    await queryInterface.dropTable('tickets');
   }
 };

@@ -1,9 +1,11 @@
 /*
-The process.exit() method is used to end the process which is running at the same time with an exit code in NodeJS. Syntax:
+The process.exit() method is used to end the process which is running at the same time with an exit code in 
+NodeJS. Syntax:
 
 process.exit( code )
 
-It can be either 0 or 1. 0 means end the process without any kind of failure and 1 means end the process with some failure
+It can be either 0 or 1. 0 means end the process without any kind of failure and 1 means end the process with
+some failure
 
 process is predefined module, so we don't have to install it in our directory.
 

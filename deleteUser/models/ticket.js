@@ -2,12 +2,15 @@
 module.exports = (sequelize, DataTypes) => {
   const Ticket = sequelize.define('Ticket', {
     title: DataTypes.STRING,
-    userId: DataTypes.INTEGER
-  }, {});
+    user_id: DataTypes.INTEGER
+  }, {
+    tableName: 'tickets',
+    underscored: true
+  });
 
   Ticket.associate = function(models) {
     Ticket.belongsTo(models.User, {
-      foreignKey: 'userId'
+      foreignKey: 'user_id'
     });
   };
 

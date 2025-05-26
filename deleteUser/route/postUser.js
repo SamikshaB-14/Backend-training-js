@@ -3,6 +3,7 @@ const router = express.Router();
 const { User } = require('../models');
 
 // POST /users
+// { "name":"Samiksha" }
 router.post('/', async (req, res) => {
   try {
     const { name } = req.body;
