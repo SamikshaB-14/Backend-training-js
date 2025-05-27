@@ -2,7 +2,12 @@ Babel is a toolchain that is mainly used to convert ECMAscript 2015+ code into a
 
 babel can - 
 1. Transform syntax
-2. Polyfill features that are missing in your target environments
+2. Polyfill features that are missing in your target environments.
+A Polyfill is a piece of code used to provide modern functionality on older browsers that do not natively 
+support it. For example, there are some JavaScript functions/features that Google Chrome supports but Internet 
+Explorer does not support (like Promises or Object.assign()). In order to ensure that the website doesn't break 
+in IE, a developer could write a piece of polyfill code that simulates the missing functionality that IE does 
+ not support.
 3. Source code transformations
 
 @babel/core - This is the main package to run any babel setup or configuration
