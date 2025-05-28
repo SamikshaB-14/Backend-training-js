@@ -1,0 +1,32 @@
+Jest is a delightful js testing framework with a focus on simplicity.
+
+to install 
+npm install --save-dev jest
+
+It was mainly built for React, Node, Babel, TypeScript, Angular, Vue, and JavaScript-based applications. It 
+primarily focuses on simplicity and support for large web applications. Jest was built on top of Jasmine with 
+multiple layers.
+
+features of Jest Framework:
+
+1. Optimized for fast and parallel test execution.
+2. Simplifies testing with built-in module and function mocking.
+3. Supports snapshot testing for UI regression.
+4. Requires minimal setup for quick integration.
+5. Automatically generates detailed code coverage reports.
+6. Offers a wide range of matchers for precise assertions.
+7. Integrates seamlessly with Node.js and popular frameworks.
+8. Includes a watch mode to re-run tests on file changes.
+
+Its features allow developers to test individual components, verify module interactions, validate APIs, and 
+detect regression issues. It leverages built-in mocking and snapshot capabilities for efficient testing 
+workflows.
+
+common use cases of Jest:
+
+1. Unit Testing: Test individual components or functions in isolation.
+2. Integration Testing: Verify the interaction between different modules or services.
+3. UI Testing: Perform snapshot tests to ensure consistent UI rendering.
+4. API Testing: Validate server-side logic and RESTful endpoints.
+5. Mocking and Spying: Test behavior by simulating dependencies and observing function calls.
+6. Regression Testing: Detect unintended changes in application behavior over time.

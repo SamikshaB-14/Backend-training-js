@@ -1,0 +1,9 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`getUser matches the snapshot 1`] = `
+{
+  "email": "deva@gmail.com",
+  "id": 1,
+  "name": "Prabhu",
+}
+`;

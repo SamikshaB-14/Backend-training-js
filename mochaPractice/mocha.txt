@@ -1,0 +1,13 @@
+Mocha is a js test framework which can run on Node.js and on the browser.
+
+to install mocha 
+Globally - npm install --global mocha
+locally - npm install -- save-dev mocha
+
+to verify globally - npm list -g
+to verify locally - npm list -l
+
+how to write tests using mocha:
+Create test suite using describe()
+Create test case using it()
+
